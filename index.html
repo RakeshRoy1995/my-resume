@@ -25,6 +25,8 @@
   <link rel="stylesheet" type="text/css" href="assets/css/owl.carousel.min.css" />
   <!-- Custom Stylesheet -->
   <link rel="stylesheet" type="text/css" href="assets/css/style.css" />
+  <!-- Articles section -->
+  <link rel="stylesheet" type="text/css" href="assets/css/articles.css" />
   <!-- Colors Css -->
   <link id="color-switcher" type="text/css" rel="stylesheet" href="#" />
 </head>
@@ -71,6 +73,9 @@
                 <a class="nav-link smooth-scroll" href="#services">What I Do</a>
               </li>
               <li class="nav-item">
+                <a class="nav-link smooth-scroll" href="#articles">My Writing</a>
+              </li>
+              <li class="nav-item">
                 <a class="nav-link smooth-scroll" href="#skills">Skills</a>
               </li>
               <li class="nav-item">
@@ -94,12 +99,7 @@
             </ul>
           </div>
           <ul class="social-icons social-icons-muted social-icons-sm mt-lg-auto ml-auto ml-lg-0 mb-n1 d-flex">
-            <li class="social-icons-facebook">
-              <a data-toggle="tooltip" href="https://www.facebook.com/rakesh.rex.52/" target="_blank" title=""
-                data-original-title="Facebook">
-                <i class="fab fa-facebook" aria-hidden="true"></i>
-              </a>
-            </li>
+            
             <li class="social-icons-linkedin">
               <a data-toggle="tooltip" href="https://www.linkedin.com/in/rakesh-roy-48a938134/" target="_blank" title=""
                 data-original-title="LinkedIn">
@@ -118,20 +118,6 @@
               <a data-toggle="tooltip" href="https://daily.dev/rakeshroy" target="_blank" title=""
                 data-original-title="daily.dev">
                 <i class="fas fa-code" aria-hidden="true"></i>
-              </a>
-            </li>
-
-            <li class="social-icons-github">
-              <a data-toggle="tooltip" href="https://www.youtube.com/@RakeshRex-uz2sv" target="_blank" title="You Tube channel"
-                data-original-title="GitHub">
-                <i class="fab fa-youtube-square" aria-hidden="true"></i>
-              </a>
-            </li>
-
-            <li class="social-icons-github">
-              <a data-toggle="tooltip" href="https://www.facebook.com/people/Namanami/61552998683971" target="_blank" title="Facebook Page"
-                data-original-title="GitHub">
-                <i class="fab fa-facebook" aria-hidden="true"></i>
               </a>
             </li>
 
@@ -298,6 +284,83 @@
         </div>
       </section>
       <!-- Services end -->
+
+      <section id="articles" class="section">
+        <div class="container px-lg-5">
+          <!-- Heading -->
+          <div class="position-relative d-flex text-center mb-5">
+            <h2 class="text-24 text-light opacity-4 text-uppercase font-weight-600 w-100 mb-0">
+              Articles
+            </h2>
+            <p class="text-9 text-dark font-weight-600 position-absolute w-100 align-self-center line-height-4 mb-0">
+              My Writing<span
+                class="heading-separator-line border-bottom border-3 border-primary position-abolute d-block mx-auto"></span>
+            </p>
+          </div>
+          <!-- Heading end-->
+
+          <p class="text-center text-4 text-muted mb-4 mx-auto" style="max-width: 680px;">
+            Notes, deep dives and guides on <b class="text-dark">System Design</b> and <b class="text-dark">AI</b>,
+            published on LinkedIn, GitHub and as free PDFs.
+          </p>
+
+          <div id="articles-stats" class="articles-stats"></div>
+
+          <div class="articles-controls">
+            <div class="articles-pills" id="articles-topic">
+              <button type="button" class="articles-pill active" data-value="all">All Topics</button>
+              <button type="button" class="articles-pill" data-value="system-design"><i class="fas fa-project-diagram"></i>System Design</button>
+              <button type="button" class="articles-pill" data-value="ai"><i class="fas fa-brain"></i>AI</button>
+            </div>
+            <div class="articles-pills" id="articles-source">
+              <button type="button" class="articles-pill active" data-value="all">All Sources</button>
+              <button type="button" class="articles-pill" data-value="linkedin"><i class="fab fa-linkedin"></i>LinkedIn</button>
+              <button type="button" class="articles-pill" data-value="pdf"><i class="fas fa-file-pdf"></i>PDF</button>
+            </div>
+            <div class="articles-search">
+              <i class="fas fa-search"></i>
+              <input id="articles-q" type="search" placeholder="Search articles..." aria-label="Search articles" />
+            </div>
+          </div>
+
+          <div id="articles-featured" class="mb-4"></div>
+          <div id="articles-grid" class="row"></div>
+
+          <div class="text-center">
+            <button id="articles-more" type="button" class="btn btn-outline-primary rounded-pill shadow-none px-4" style="display:none;">
+              Load more
+            </button>
+          </div>
+
+          <div class="articles-follow">
+            <a class="btn btn-primary rounded-pill shadow-none" href="https://www.linkedin.com/in/rakesh-roy-48a938134/recent-activity/all/" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-linkedin mr-1"></i> Follow on LinkedIn
+            </a>
+            <a class="btn btn-outline-dark rounded-pill shadow-none" href="https://github.com/RakeshRoy1995" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-github mr-1"></i> More on GitHub
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- PDF preview modal -->
+      <div class="modal fade" id="pdfModal" tabindex="-1" role="dialog" aria-labelledby="pdfModalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title text-4" id="pdfModalTitle"></h5>
+              <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+            </div>
+            <div class="modal-body p-0">
+              <iframe id="pdfModalFrame" title="PDF preview" src="about:blank"></iframe>
+            </div>
+            <div class="modal-footer">
+              <a id="pdfModalOpen" class="btn btn-primary rounded-pill shadow-none" href="#" target="_blank" rel="noopener noreferrer">Open in new tab</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Articles end -->
 
       <section id="skills" class="section">
         <div class="container px-lg-5">
@@ -1191,6 +1254,9 @@
   <script src="assets/js/jquery.magnific-popup.min.js"></script>
   <!-- Custom Script -->
   <script src="assets/js/custom.js"></script>
+  <!-- Articles -->
+  <script src="assets/js/articles.js"></script>
+  <script src="assets/js/articles-render.js"></script>
 </body>
 
 <!-- Mirrored from demo.harnishdesign.net/html/simone/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Fri, 08 Jan 2021 18:55:46 GMT -->
